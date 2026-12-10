@@ -7,7 +7,7 @@
         <form #signupForm="ngForm" (ngSubmit)="onSignUp()">
           <div class="form-group mb-3">
             <label for="userName">User Name*</label>
-            <input type="text" class="form-control" name="userName" minlength="6" pattern="[A-Za-z]+" #userName="ngModel" ngModel required3>
+            <input type="text" class="form-control" name="userName" minlength="6" pattern="[A-Za-z]+" #userName="ngModel" ngModel required>
 
             <strong class="text-danger" *ngIf="userName.touched && userName.hasError('required')">
               UserName is required field !
@@ -47,7 +47,7 @@
             </strong>
             </div>
             <div class="form-group mb-3">
-            <label for="Answer">Your Answer*</label>
+            <label for="Answer">Answer*</label>
             <input type="text" name="Answer" class="form-control" #Answer="ngModel" id="Answer" ngModel required Answer>
             <strong class="text-danger" *ngIf="Answer.touched && Answer.hasError('required')">Answer is required field !</strong>
           </div>
